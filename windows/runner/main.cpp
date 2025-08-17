@@ -1,4 +1,4 @@
-#include <flutter/dart_project.h>
+git branch -M main#include <flutter/dart_project.h>
 #include <flutter/flutter_view_controller.h>
 #include <windows.h>
 
